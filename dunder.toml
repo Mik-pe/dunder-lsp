@@ -4,7 +4,7 @@ root = "src/main.ddr"
 test_root = "tests/suite.ddr"
 
 [dependencies]
-toolchain = { git = "https://github.com/Mik-pe/dunder.git", tag = "v2.7.1", subdir = "selfhost/driver", capabilities = ["filesystem", "process", "unsafe", "stdio"], native_libs = ["c"] }
+toolchain = { git = "https://github.com/Mik-pe/dunder.git", tag = "v2.7.4", subdir = "selfhost/driver", capabilities = ["filesystem", "process", "unsafe", "stdio"], native_libs = ["c"] }
 
 [examples]
 prepare-editors = "editors/prepare.ddr"
